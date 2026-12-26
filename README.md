@@ -2,6 +2,10 @@
 
 [下载最新版本](https://github.com/xh8code/xinghuo-token-releases/releases/latest) · [历史版本](https://github.com/xh8code/xinghuo-token-releases/releases) · [客户端配置指南](https://8xh.pro/downloads)
 
+> **“全网唯一，云机接入 Claude 原生满血系统。”**
+>
+> —— [星火AI 智能网关 · 企业专属云机方案](https://8xh.pro/#enterprise)
+
 ## Claude Code 与多模型 API 怎么配置
 
 先确认客户端要求的接口格式。使用 [星火AI 智能网关](https://8xh.pro/) 时，两种常见配置的地址不同。
